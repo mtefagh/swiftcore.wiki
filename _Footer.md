@@ -1,1 +1,1 @@
-Copyright © 2018-2019 [swiftcore](https://mtefagh.github.io/swiftcore/)
+Copyright © 2018-2020 [swiftcore](https://mtefagh.github.io/swiftcore/)
